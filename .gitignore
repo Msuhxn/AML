@@ -4,3 +4,5 @@ fastf1_cache/
 data/cifar-10-batches-py/
 data/cifar-10-python.tar.gz
 *.pt
+laps_2026.pkl
+laps_2026.pkl
